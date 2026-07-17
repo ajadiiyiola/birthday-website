@@ -43,9 +43,7 @@ export default function Hero() {
               (e.currentTarget as HTMLImageElement).style.display = "none";
             }}
           />
-          <div className="absolute inset-0 flex items-center justify-center text-lavender-400 text-sm font-hand pointer-events-none">
-            add her favorite portrait here
-          </div>
+        
         </div>
         <p className="absolute bottom-4 left-0 right-0 text-center font-hand text-lavender-700 text-xl">
           my favorite person ♥
